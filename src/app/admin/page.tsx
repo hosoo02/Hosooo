@@ -13,7 +13,7 @@ import {
   deleteMessage, countUnread, uploadAvatar,
   Settings, Project, Experience, Message,
 } from '@/lib/data';
-import { auth, signOut, onAuthChange } from '@/lib/auth';
+import { auth, signOut, onAuthChange } from "@/lib/auth";
 
 type Tab = 'content' | 'inbox' | 'database';
 
